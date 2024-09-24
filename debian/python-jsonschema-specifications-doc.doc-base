@@ -1,0 +1,9 @@
+Document: python-jsonschema-specifications-doc
+Title: jsonschema-specifications Documentation
+Author: N/A
+Abstract: Sphinx documentation for jsonschema-specifications
+Section: Programming/Python
+
+Format: HTML
+Index: /usr/share/doc/python-jsonschema-specifications-doc/html/index.html
+Files: /usr/share/doc/python-jsonschema-specifications-doc/html/*
